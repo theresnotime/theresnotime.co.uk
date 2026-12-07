@@ -73,7 +73,10 @@
     },
     "holly.mlem.systems": {
         "href": "https://holly.mlem.systems",
-        "src": "https://holly.mlem.systems/img/badges/holly.png"
+        "src": "https://holly.mlem.systems/img/badges/holly.png",
+        "hidden": true,
+        "comment": "Link broken",
+        "dng": true
     },
     "filmroellchen.eu": {
         "href": "https://filmroellchen.eu",
@@ -96,7 +99,10 @@
     },
     "shift.gay": {
         "href": "https://shift.gay",
-        "src": "https://shift.gay/88x31.png"
+        "src": "https://shift.gay/88x31.png",
+        "hidden": true,
+        "comment": "Link broken",
+        "dng": true
     },
     "smolderg.xyz": {
         "href": "https://smolderg.xyz",
@@ -149,7 +155,10 @@
     },
     "73926.gaycat.me": {
         "href": "https://73926.gaycat.me",
-        "src": "https://73926.gaycat.me/images/buttons/jade88x31.png"
+        "src": "https://73926.gaycat.me/images/buttons/jade88x31.png",
+        "hidden": true,
+        "comment": "Link broken",
+        "dng": true
     },
     "finlee.ee": {
         "href": "https://finlee.ee",
@@ -229,7 +238,10 @@
     },
     "ravenwinters.org": {
         "href": "https://ravenwinters.org",
-        "src": "https://ravenwinters.org/buttons/sparklepanic-button.gif"
+        "src": "https://ravenwinters.org/buttons/sparklepanic-button.gif",
+        "hidden": true,
+        "comment": "Link broken",
+        "dng": true
     },
     "lunyathe.gay": {
         "href": "http://lunyathe.gay",
@@ -239,5 +251,9 @@
         "href": "https://byte.at.awawa.club",
         "src": "https://byte.at.awawa.club/88x31.jpg",
         "alt": "88x31 button, enby flag with Byte written on it, and a botsona"
+    },
+    "nightshade": {
+        "href": "https://nshd.cc",
+        "src": "https://nshd.cc/88x31/47148.png"
     }
 }
